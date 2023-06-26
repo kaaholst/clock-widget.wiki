@@ -1,5 +1,3 @@
-# Privacy Policy
-
 for [Clock, Date and Weather Widget](http://play.google.com/store/apps/details?id=dk.aaholst.clockwidget)
 
 This app does not collect, store or share any personal information in any way.
