@@ -1,6 +1,10 @@
-for [Clock, Date and Weather Widget](http://play.google.com/store/apps/details?id=dk.aaholst.clockwidget)
+Privay policy for [Clock, Date and Weather Widget](http://play.google.com/store/apps/details?id=dk.aaholst.clockwidget)
 
-This app does not collect, store or share any personal information in any way.
+This app does not collect, store or share any personal information in any way. The app contains ads. Advertisers may use your personal data as described in [Advertising](#Advertising) below.
+
+## Advertising
+* Personalized advertising and content, advertising and content measurement, audience research and services development.
+* Store and/or access information on a device.
 
 ## Location
 This app requests permission to access location to be able to fetch the weather forecast for the current location.
